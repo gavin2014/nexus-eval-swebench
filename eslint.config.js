@@ -8,13 +8,6 @@ export default tseslint.config(
   {
     files: ["src/**/*.ts"],
     languageOptions: {
-      parserOptions: {
-        projectService: true,
-        tsconfigRootDir: import.meta.dirname,
-        projectService: {
-          allowDefaultProject: ["*.config.js", "src/*.test.ts"],
-        },
-      },
       globals: {
         ...globals.node,
         ...globals.vitest,
